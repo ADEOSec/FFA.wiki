@@ -42,4 +42,7 @@ bir CTF sistemine sahip olabilirsiniz :)
   bundle exec cap production db:seed
 ```
 
-* Ve artık sistemimiz hazır şimdi domain/admin den ffa@adeosecurity.com asdqwe123 bilgileri ile giriş yapabilirsiniz :)
+* Ve artık sistemimiz hazır şimdi domain/admin den,  
+Email: ffa@adeosecurity.com   
+Parola: asdqwe123   
+bilgileri ile giriş yapabilirsiniz :)
